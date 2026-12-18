@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Full-bleed background with 15% safe zone padding for Android maskable icons -->
+  <rect width="512" height="512" fill="#0B0C10"/>
+  <rect x="76" y="76" width="360" height="360" rx="80" fill="#FFFFFF"/>
+  <path d="M174 148h88c50 0 84 30 84 74 0 45-34 74-84 74h-44v68c0 9-7 16-16 16h-28c-9 0-16-7-16-16V164c0-9 7-16 16-16z" fill="#0B0C10"/>
+  <path d="M218 188v66h42c26 0 42-13 42-33s-16-33-42-33h-42z" fill="#F5B82E"/>
+  <rect x="268" y="308" width="96" height="58" rx="26" fill="#F5B82E"/>
+  <circle cx="294" cy="337" r="8" fill="#0B0C10"/>
+  <circle cx="336" cy="329" r="5" fill="#0B0C10"/>
+  <circle cx="345" cy="338" r="5" fill="#0B0C10"/>
+  <circle cx="336" cy="347" r="5" fill="#0B0C10"/>
+  <circle cx="327" cy="338" r="5" fill="#0B0C10"/>
+</svg>

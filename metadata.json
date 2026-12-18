@@ -1,0 +1,6 @@
+{
+  "name": "inPlay Lounge",
+  "description": "نظام متكامل لإدارة صالات البلايستيشن والكافيه مع مزامنة فورية وشاشات عرض وجسر شبكة محلية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
